@@ -1,0 +1,1 @@
+Copyright © typeahead-standlone.js 2020
