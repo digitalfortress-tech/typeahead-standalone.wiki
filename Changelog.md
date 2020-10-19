@@ -1,3 +1,7 @@
+**v1.1.0 (Oct 20th 2020)**
+- Update Demo to include live example, add tracking
+- upgrade all dev packages
+
 **v1.0.0 (Oct 19th 2020)**
 
  - Add constants, fix types, update readme
