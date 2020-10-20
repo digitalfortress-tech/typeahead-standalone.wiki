@@ -1,3 +1,9 @@
+**v1.2.0 (Oct 21st 2020)**
+- Select by default only when a single suggestion is available
+- prefix `tt-*` to all classnames for exclusivity
+- refactor `settings` to `config`, update dependencies
+- Provide a default `onSelect` fn, add helpers
+
 **v1.1.0 (Oct 20th 2020)**
 - Update Demo to include live example, add tracking
 - upgrade all dev packages
