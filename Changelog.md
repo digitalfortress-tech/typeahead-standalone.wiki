@@ -1,3 +1,11 @@
+**v1.5.0 (Oct 27th 2020)**
+- Add example demonstrating ajax requests
+- deprecate `customize` config param
+- if raw input is empty, clear everything immediately
+- use selected item on tab
+- improve scroll perf
+- Update position of listbox, update classnames
+
 **v1.4.0 (Oct 26th 2020)**
 - Update wrapper classnames
 - Add, config `hint` option to typeahead, update types
