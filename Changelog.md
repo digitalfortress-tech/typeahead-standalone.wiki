@@ -1,3 +1,9 @@
+**v1.6.0 (Oct 28th 2020)**
+- Deprecate `showOnFocus` config option
+- Fix showOnFocus config option
+- Deprecate `resize` event handler
+- deprecate `scroll` event handler
+
 **v1.5.0 (Oct 27th 2020)**
 - Add example demonstrating ajax requests
 - deprecate `customize` config param
