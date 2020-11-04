@@ -1,3 +1,13 @@
+**v1.7.0 (Nov 5th 2020)**
+- Style demo and use in-house code editor
+- update demo dev mode handling
+- fix: `selectPrev`, `selectNext` when handling limited suggestions
+- Add, config `group` template. Deprecate `renderGroup` config option
+- Add `notFound` template, deprecate `emptyMsg`, wrap header, footer templates
+- Add support for `header` and `footer` template
+- deprecate `render` config option
+- Add templates for `suggestions`
+
 **v1.6.0 (Oct 28th 2020)**
 - Deprecate `showOnFocus` config option
 - Fix showOnFocus config option
