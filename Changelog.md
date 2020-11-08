@@ -1,3 +1,10 @@
+**v1.8.0 (Nov 9th 2020)**
+- update Readme to clarify overriding styling
+- Deprecate `keyup` listener in favor of `input` listener
+- rename variables for greater clarity
+- Style demo search item box by its templates
+- Add custom class to wrapper element instead of list container
+
 **v1.7.0 (Nov 5th 2020)**
 - Style demo and use in-house code editor
 - update demo dev mode handling
