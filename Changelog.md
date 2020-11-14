@@ -1,3 +1,18 @@
+**v1.9.0 (Nov 14th 2020)**
+- update typeaheadSource type, test fetchWrapper
+- refactor to use async, await. Remove unrequired post method from fetchWrapper
+- Add `fetchWrapper`
+- update trie algorithm to add multiple words, update tests
+- move `onSelect` handler to helper
+- Add unit test for normalizer
+- Add `normalizer` and normalize local data
+- Add new config option - `normalizer`
+- Add unit test for trie
+- Add, **configure Jest** unit testing
+- Add/use trie data structure algorithm for autocomplete
+- update search input type from text to search
+- Add templating JS fiddle as the 3rd example
+
 **v1.8.0 (Nov 9th 2020)**
 - update Readme to clarify overriding styling
 - Deprecate `keyup` listener in favor of `input` listener
