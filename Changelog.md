@@ -1,3 +1,17 @@
+**v2.0.0 (Nov 19th 2020)**
+- Update `readme.md` for major version
+- check `noSuggestionCb()` immediately in update hook
+- use frozen input as the cache string
+- render notFound template only when remote results are available
+- Better handling of noResults templates, check-templates existence earlier
+- optimize checks for existence of remote
+- deprecate `updateScroll()` method
+- Make listContainer to stay in DOM, play only with visibility
+- Add `remote debounce` config option
+- Add suggestion retrieval from remote
+- Add possibility to limit items found in trie
+- integrate `trie` search with typeahead, deprecate `config.fetch()`
+
 **v1.9.0 (Nov 14th 2020)**
 - update typeaheadSource type, test fetchWrapper
 - refactor to use async, await. Remove unrequired post method from fetchWrapper
