@@ -1,3 +1,9 @@
+**v2.1.0 (Nov 21st 2020)**
+- Fix destruction of the typeahead instance correctly
+- Merge suggestions correctly while using local+remote data sources
+- Bugfix: Fix `noResults` template rendering multiple times when on fully local
+- update demo examples to be compatible with `v2.0.0`
+
 **v2.0.0 (Nov 19th 2020)**
 - Update `readme.md` for major version
 - check `noSuggestionCb()` immediately in update hook
