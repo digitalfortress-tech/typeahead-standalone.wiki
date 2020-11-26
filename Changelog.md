@@ -1,3 +1,9 @@
+**v2.2.0 (Nov 26th 2020)**
+- Deprecate `debounceWaitMs` config option and `EventTrigger`
+- docs: improve, clarify readme.md
+- Render not found template immediately if remote request was cached
+- hide suggestions list via a class
+
 **v2.1.0 (Nov 21st 2020)**
 - Fix destruction of the typeahead instance correctly
 - Merge suggestions correctly while using local+remote data sources
