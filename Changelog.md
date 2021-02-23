@@ -1,3 +1,10 @@
+
+**v2.3.0 (Feb 23rd 2021)**
+- Add example of prefetched data to Demo
+- Add support for prefetching data
+- Add fn to check for LS support
+- update readme.md for readibility
+
 **v2.2.0 (Nov 26th 2020)**
 - Deprecate `debounceWaitMs` config option and `EventTrigger`
 - docs: improve, clarify readme.md
