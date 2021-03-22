@@ -1,3 +1,7 @@
+**v2.4.0 (Mar 22nd 2021)**
+- docs: fix syntax error in doc
+- feat: refactor `startEvent` param to `when`, update dependencies
+- chore: deprecate trailing flags
 
 **v2.3.0 (Feb 23rd 2021)**
 - Add example of prefetched data to Demo
