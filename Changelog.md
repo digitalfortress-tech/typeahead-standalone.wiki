@@ -1,3 +1,26 @@
+**v3.0.0 (May 14th 2021)**
+- 🐛 bugfix: Fix backfilling of remote suggestions
+- ✨🎨📝 update demo
+- 📝 docs: update Readme
+- 🎨 refactor: add deduplicateArr helper method
+- 🐛 bugfix: filter submitted form data
+- ✨🔥⚡️ optimise trie methods and fix dependents
+- ✨ feat: add `dataTokenizer`, query tokenizer
+- ✨🔥 feat: optimize trie
+- ✅ test: update e2e test
+- 🔥✨✅🍱 feat: setup end to end tests with Cypress
+- ⚡️🔥✨ sort items when groups are used, deduplicate matches
+- bugfix: verify that `group` label is displayed only once
+- bugfix: display hint only for query matches
+- ✨🐛⚡️ feat: Add support `dataTokens` config options
+- optimize check for existing templates
+- deprecate `normalizer` config option
+- ✨💥🏗️ feat: allow using any prop as display label
+- update trie `addAll` method to accept dynamic identifier
+- use helper function to check objects
+- chore: transfer repo to digitalfortress
+- docs: add link to config params
+
 **v2.4.0 (Mar 22nd 2021)**
 - docs: fix syntax error in doc
 - feat: refactor `startEvent` param to `when`, update dependencies
