@@ -1,3 +1,12 @@
+**v3.0.5 (July 6th 2021)**
+- 🐛 Fix local source type
+- 🔨 copy types.d.ts manually within a script 
+- 🏷️ expose typescript types
+- 📝 use bundlephobia size bagde
+- chore: bump patch version
+- docs: update live demo link
+- 💄 chore: remove unrequired setting of position 
+
 **v3.0.0 (May 14th 2021)**
 - 🐛 bugfix: Fix backfilling of remote suggestions
 - ✨🎨📝 update demo
