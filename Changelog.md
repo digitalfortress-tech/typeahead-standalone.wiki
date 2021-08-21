@@ -1,3 +1,13 @@
+**v3.1.0 (Aug 21st 2021)**
+- ✅ test: Fix broken e2e test
+- 🗑️ chore: cleanup, deprecate code
+- ♻️ chore: minor refactoring to arrow functions
+- ✨♻️ feat: add autoSelect suggestion config option
+- 🔥 chore: remove redundant code
+- ✨🔥 feat: deprecate autoselection of first suggestion, update hint mechanism
+- 🌐📝 Add error codes
+- 📝🐛 fix: make dev form submit, update doc
+
 **v3.0.5 (July 6th 2021)**
 - 🐛 Fix local source type
 - 🔨 copy types.d.ts manually within a script 
