@@ -1,3 +1,10 @@
+**v3.2.0 (Dec 12th 2021)**
+- 👽️🧑‍💻 Update demo to use local prefetch resource
+- 🐛 Fix Ajax example for demo
+- Add list of countries for online example
+- chore: fix browser field in package.json
+- Setup code scanning analysis workflow
+
 **v3.1.0 (Aug 21st 2021)**
 - ✅ test: Fix broken e2e test
 - 🗑️ chore: cleanup, deprecate code
