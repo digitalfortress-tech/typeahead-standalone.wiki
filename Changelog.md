@@ -1,3 +1,13 @@
+**v3.3.0 (Dec 22nd 2021)**
+- ✨ feat: Make gAdvert sticky on demo page
+- 📝 docs: Add basic example preview
+- ✅ add test to verify suggestions for queries entered in reverse order
+- 📝🩹 Fix demo links, update doc
+- ♻️  use better api calls for e2e tests
+- ✅ Add test to check hint for multiple space separated queries
+- 🐛 fix hint generation for multiple-queries
+- ⬆️  Upgrade dependencies and fix vulnerabilites in packages
+
 **v3.2.0 (Dec 12th 2021)**
 - 👽️🧑‍💻 Update demo to use local prefetch resource
 - 🐛 Fix Ajax example for demo
