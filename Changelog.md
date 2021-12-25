@@ -1,3 +1,12 @@
+**v3.4.0 (Dec 25th 2021) Christmas **
+- ✅ test: Add test for check sorting preference, sort by groups
+- ✅🩹 test: Fix broken tests
+- ⚡️🐛 fix: avoid redrawing of list when groups exist, improve sorting
+- ✨ Sort suggestions by giving preference to start of the query
+- ⚡️ refactor: improve setting of classes
+- 🐛 fix: remove hardcoded value in favor of param
+- 🩹 fix: remove stickyness for mobile devices
+
 **v3.3.0 (Dec 22nd 2021)**
 - ✨ feat: Make gAdvert sticky on demo page
 - 📝 docs: Add basic example preview
