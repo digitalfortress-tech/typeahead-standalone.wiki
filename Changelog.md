@@ -1,3 +1,9 @@
+**v3.5.0 (Dec 28th 2021)**
+- ✅ test: check `requestOptions` for fetch API
+- ⚡️ optimise fetch wrapper options and add `requestOptions` to prefetch
+- Added docs for request options 
+- Added `requestOptions` to remote
+
 **v3.4.0 (Dec 25th 2021) Christmas**
 - ✅ test: Add test for check sorting preference, sort by groups
 - ✅🩹 test: Fix broken tests
