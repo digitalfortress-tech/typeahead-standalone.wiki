@@ -1,3 +1,11 @@
+**v3.6.0 (April 24th 2022)**
+- ✅📝 Add docs, tests for onSubmit callback
+- 🐛 Fix highlight input pattern
+- ✨ Add onSubmit config param
+- ✨ Allow propogation of events to allow multiple click handlers
+- 🩹 Fix closing order of suggestions list
+- 📝 docs: Add donate via paypal shield
+
 **v3.5.0 (Dec 28th 2021)**
 - ✅ test: check `requestOptions` for fetch API
 - ⚡️ optimise fetch wrapper options and add `requestOptions` to prefetch
