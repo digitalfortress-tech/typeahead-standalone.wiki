@@ -1,3 +1,23 @@
+**v4.0.0 (April 28th 2022)**
+ - ⚡️ feat: optimize highlight function
+ - 🗑️ Deprecate and remove global debounce timeout
+ - ♻️✅ refactor update callback, add test for focus event
+ - ♻️~🗑️ refactor: Deprecate containerVisible method
+ - ✨⚡️ feat: Separate css and js assets 💥 Breaking Change
+ - ✅ test: Add e2e tests for transform callback (on Prefetch, Remote)
+ - ♻️ refactor: named functions to named const es6
+ - 🩹✅ fix: handle storedInput correctly
+ - ✅ test: fix e2e tests, fix sort
+ - ✨♻️ feat: update keyboard handling mechanism to provide better hints on selection
+ - ⚡️ fix: remove double sorting whilst using groups
+ - 🔥 Standardize all templates to be callbacks 💥Breaking Change
+ - ✨🔥 feat: cache remote response for non-trie matches
+ - 🗑️⚰️ Deprecate, remove datastore
+ - ✨✅📝 feat: Add process hook for prefetch source, update tests/docs
+ - ⚡️📝 feat: improve transform callback handling, update docs
+ - ✨ feat: update onSubmit config param to pass selected item if available
+ - ✨🗑️ feat: add display config option and deprecated onSelect 💥 BreakingChange
+
 **v3.6.0 (April 24th 2022)**
 - ✅📝 Add docs, tests for onSubmit callback
 - 🐛 Fix highlight input pattern
