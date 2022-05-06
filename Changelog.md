@@ -1,3 +1,10 @@
+**v4.1.0 (May 6th 2022)**
+- ⚡️✨ Handle collisions correctly, add `identity` config option
+- 📑 docs: update package highlights
+- 🩹 fix: fix script loading order for demo
+- 🔖 patch version bump to v4.0.1
+- 📝 docs: Fix install doc CDN links and misc typos
+
 **v4.0.0 (April 28th 2022)**
  - ⚡️ feat: optimize highlight function
  - 🗑️ Deprecate and remove global debounce timeout
