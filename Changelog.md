@@ -1,3 +1,6 @@
+**v4.2.0 (June 2nd 2022)**
+- 🦸‍💪⚜️ Refactor code, deprecate IE focus evnt, fail early for malformed args
+
 **v4.1.0 (May 6th 2022)**
 - ⚡️✨ Handle collisions correctly, add `identity` config option
 - 📑 docs: update package highlights
