@@ -1,3 +1,11 @@
+**v4.3.0 (June 9th 2022)**
+- 🐛 fix: escape regex chars within the hint correctly
+- 🛡 chore: Add `security.md`
+- 🔨📝✨ chore: Add issue, PR templates/config & funding info
+- 🏷️ Improve typings for Trie, es6 trie updates
+- 🩹 verify that source is an object
+- 🏷️ chore: Update typeahead data source types
+
 **v4.2.0 (June 2nd 2022)**
 - 🦸‍💪⚜️ Refactor code, deprecate IE focus evnt, fail early for malformed args
 
