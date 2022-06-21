@@ -1,3 +1,8 @@
+**v4.4.0 (June 22nd 2022)**
+- ✅🧪 test: add test for custom `display` fn with handling for optional 2nd arg 
+- 📝 docs: add details for Event arg in display callback
+- ✨ feat: pass `event` arg to display callback
+
 **v4.3.0 (June 9th 2022)**
 - 🐛 fix: escape regex chars within the hint correctly
 - 🛡 chore: Add `security.md`
