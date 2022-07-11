@@ -1,3 +1,30 @@
+**v4.5.0 (July 11th 2022)**
+- 📱 docs: Add mobile sub nav
+- ♻️🗑️ Deprecate klipse plugin and use codepen prefill embeds
+- ⛹️‍♂️ docs: Add page playground
+- 📝 docs: Add instructions for References section
+- 💄 docs: Add instructions for styling
+- 📝 docs: update missing config params
+- 🐛 fix: Deduplicate space separated suggestions correctly
+- ✨ docs: Add config page details
+- 🎨 docs: update cover image and tag line
+- ✨💄 docs: Add page to list configuration options scaffold
+- ✨🎨🔥 docs: Add usage instructions
+- ✨🎨 docs: Finalise install page
+- 🎨💄 style: Add styling/handling for code blocks and tabs
+- ✡︎ docs: Update tags to include trending stuff
+- ✪ docs: Add installation instructions
+- ✷ Add intro page for demo
+- docs: update base page
+- 🎉🔥 feat: Add docs scaffold SPA
+- 🔍️ update meta tags for demo, add main img
+- 💄 style: update nav-submenu spacing
+- 🎨✨ style: update link styling for examples page
+- ⚡️🎨 feat: Add smooth scroll to internal links of demo pg
+- ✨💄 feat: Add a navigable menu for demo page
+- 🎨 style: Add favicon for demo example page
+- 🚧 fix: update css for code-mirror, reduce css load priority
+
 **v4.4.0 (June 22nd 2022)**
 - ✅🧪 test: add test for custom `display` fn with handling for optional 2nd arg 
 - 📝 docs: add details for Event arg in display callback
