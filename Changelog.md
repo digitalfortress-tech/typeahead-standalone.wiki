@@ -1,3 +1,21 @@
+
+**v4.6.0 (July 22nd 2022)**
+- ⚡️ test: finalize dev test 
+ - ✨ feat: autoscroll to selected item during keyboard navigation 
+ - 🧪 feat: Add dev test page 
+ - chore: move assets into demo directory 
+ - ✨ docs: add scroll to top btn 
+ - 📝 docs: update playground examples 
+ - 🐛 fix: Ensure diacritics works correctly with suggestion data 
+ - 🌱 docs: add playground examples 
+ - 📝🎨🔍️ docs: Add sitemap, robots.txt, 404 template 
+ - 📝 docs: Add section links to all pages 
+ - ✨🔍️📝 docs: add internal section link nav handling 
+ - ✨🌐 feat: Add language diacritic support 
+ - 🌐 docs: Add info about browser support 
+ - 🩹 fix: recalculate sticky position on fragment load for docs
+
+
 **v4.5.0 (July 11th 2022)**
 - 📱 docs: Add mobile sub nav
 - ♻️🗑️ Deprecate klipse plugin and use codepen prefill embeds
