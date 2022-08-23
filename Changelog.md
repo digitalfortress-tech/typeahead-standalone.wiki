@@ -1,3 +1,13 @@
+**v4.7.0 (Aug 23rd 2022)**
+ - 🐛 fix: keyboard navigation when suggestion list is not open 
+ - docs: 🩹 fix copy link on install page 
+ - ⬆️ chore: upgrade jest to v28 
+ - 📝 docs: add info about WAI-ARIA support 
+ - ✅🧪 test: setup accessibility testing with cypress-axe 
+ - ♿️ feat: complement aria attrs for list and hint elements 
+ - ⬆️  chore: upgrade dev dependencies 
+ - ♿️ feat: setup WAI-ARIA 
+ - 📝 docs: update playground pg
 
 **v4.6.0 (July 22nd 2022)**
 - ⚡️ test: finalize dev test 
