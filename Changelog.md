@@ -1,3 +1,9 @@
+**Release Notes**
+
+**v4.8.0 (Aug 23rd 2022)**
+- ✅ test: verify event retention
+- 🐛 fix: ensure retention of original input event handlers. Fixes #26
+
 **v4.7.0 (Aug 23rd 2022)**
  - 🐛 fix: keyboard navigation when suggestion list is not open 
  - docs: 🩹 fix copy link on install page 
