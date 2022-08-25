@@ -1,5 +1,9 @@
 **Release Notes**
 
+**v4.9.0 (Aug 25th 2022)**
+- ✅ test: Add test to ensure typeahead el gets added at the original position in the DOM
+- 🐛 fix: positioning of typeahead el wrt siblings
+
 **v4.8.0 (Aug 23rd 2022)**
 - ✅ test: verify event retention
 - 🐛 fix: ensure retention of original input event handlers. Fixes #26
