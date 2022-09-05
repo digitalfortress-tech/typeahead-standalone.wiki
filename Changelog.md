@@ -1,5 +1,8 @@
 **Release Notes**
 
+**v4.10.0 (Sept 5th 2022)**
+- 🐛 bugfix: keyboard navigation for cached results. Fixes #28 
+
 **v4.9.0 (Aug 25th 2022)**
 - ✅ test: Add test to ensure typeahead el gets added at the original position in the DOM
 - 🐛 fix: positioning of typeahead el wrt siblings
