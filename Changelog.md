@@ -1,5 +1,11 @@
 **Release Notes**
 
+**v4.11.0 (Sept 7th 2022)**
+- ✅ test: onsubmit hook for kbd/mouse selection
+- 🩹 fix: consistent behavior of onSubmit hook. Fixes #30
+- 📝✨🔍️ docs: Add new submenu listing nav
+- 📝 docs: update display callback description 
+
 **v4.10.0 (Sept 5th 2022)**
 - 🐛 bugfix: keyboard navigation for cached results. Fixes #28 
 
