@@ -1,5 +1,12 @@
 **Release Notes**
 
+**v4.12.0 (Sept 16th 2022)**
+- ✅ test: e2e to ensure newly loaded remote data undergoes deduplication 
+- 🗑️ chore: deprecate limit flag from internal search 
+- ⚡️⚡️⚡️ feat: improve perf by removing array deduplication 
+- ✨ feat: coerce datatokens to string 
+- 🩹 fix: consistent behavior of onSubmit callback via keyboard/mouse
+
 **v4.11.0 (Sept 7th 2022)**
 - ✅ test: onsubmit hook for kbd/mouse selection
 - 🩹 fix: consistent behavior of onSubmit hook. Fixes #30
