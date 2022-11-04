@@ -1,5 +1,10 @@
 **Release Notes**
 
+**v4.13.0 (Nov 4th 2022)**
+- 📝 doc: update doc with possibility of remote/prefetch url being a callback
+- ✅ test: Add test to ensure dynamic get params get passed as expected
+- ✨ feat: Allow modifying GET request on the fly
+
 **v4.12.0 (Sept 16th 2022)**
 - ✅ test: e2e to ensure newly loaded remote data undergoes deduplication 
 - 🗑️ chore: deprecate limit flag from internal search 
