@@ -1,5 +1,11 @@
 **Release Notes**
 
+**v4.14.0 (Nov 9th 2022)**
+- 📝 docs: additional styling while disabling hint
+- ✅ test: verify non-existence of hint element in DOM when hint is disabled
+- 🩹 fix: render hint element only when enabled. Fixes #38
+- 🔨 chore: improve url check 
+
 **v4.13.0 (Nov 4th 2022)**
 - 📝 doc: update doc with possibility of remote/prefetch url being a callback
 - ✅ test: Add test to ensure dynamic get params get passed as expected
