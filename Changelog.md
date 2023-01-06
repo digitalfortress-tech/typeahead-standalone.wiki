@@ -1,5 +1,10 @@
 **Release Notes**
 
+**v4.14.1 (06 Jan 2023)**
+- 🩹 fix: update target to support webpack 4.x 
+- ♻️ refactor: search fn within trie 
+- 📝 docs: fix typo in hint config
+
 **v4.14.0 (Nov 9th 2022)**
 - 📝 docs: additional styling while disabling hint
 - ✅ test: verify non-existence of hint element in DOM when hint is disabled
