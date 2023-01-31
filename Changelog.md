@@ -1,5 +1,10 @@
 **Release Notes**
 
+**v4.15.0 (31 Jan 2023)**
+- 📝 docs: add loader template details 
+- ✅ test: add e2e tests for loader template 
+- ✨ feat: Add a loader template
+
 **v4.14.1 (06 Jan 2023)**
 - 🩹 fix: update target to support webpack 4.x 
 - ♻️ refactor: search fn within trie 
