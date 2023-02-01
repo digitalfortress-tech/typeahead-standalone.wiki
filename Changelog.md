@@ -1,5 +1,14 @@
 **Release Notes**
 
+**v4.16.0 (01 Feb 2023)**
+- 📝 docs: Add usage details of resultSet within templates
+- ✅ test: add e2e test for template resultSet
+- ♻️  chore: move limit option to resultSet
+- ✨🎨 feat: pass resultSet to templates for fine-tuning
+- ✨ feat: add suggestion total count to the result set
+- ✨✅ feat: update trie to return count, fix unit tests
+- ♻️ chore: refactor to use a resultSet
+
 **v4.15.0 (31 Jan 2023)**
 - 📝 docs: add loader template details 
 - ✅ test: add e2e tests for loader template 
