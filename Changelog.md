@@ -1,5 +1,15 @@
 **Release Notes**
 
+**v4.17.0 (06 Feb 2023)**
+- 📝 docs: add usage details for empty template
+- ✅ test: add e2e tests for empty template mgmt
+- ✨💫 feat: allow custom html to be used in an empty template
+- ✨ feat: inject entire DOM wrapper into the resultSet
+- ✨ feat: Add empty template to display default suggestions
+- ♻️⚡️ chore: refactor no suggestion handler
+- ✅ test: add e2e test to ensure empty templates are not injected into the DOM
+- 🩹 fix: inject only truthy templates into the DOM
+
 **v4.16.0 (01 Feb 2023)**
 - 📝 docs: Add usage details of resultSet within templates
 - ✅ test: add e2e test for template resultSet
