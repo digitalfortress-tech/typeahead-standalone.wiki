@@ -1,5 +1,16 @@
 **Release Notes**
 
+**v4.18.0 (17 mars 2023)**
+- 🩹 fix: set list width in pixels to support firefox within offcanvas. Fixes #47
+- 📝 docs: add details about the new classNames config object
+- ♻️ chore: deprecate className and reuse the new classNames config for wrapper class
+- ♻️ 🏷️chore: refactor classnames, better typing
+- Allow setting custom class names (#51)
+- ♻️ chore: improvise isObject helper
+- ♻️ chore: refactor fetchWrapper to use better typing
+- 🗑️♻️ chore: remove deprecated kbd event props
+- ♻️ chore: refactor kbd event handler
+
 **v4.17.0 (06 Feb 2023)**
 - 📝 docs: add usage details for empty template
 - ✅ test: add e2e tests for empty template mgmt
