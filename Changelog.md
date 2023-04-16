@@ -1,5 +1,15 @@
 **Release Notes**
 
+**v4.19.0 (16 avril 2023)**
+- 🐛 fix: FF mobile handle input event being called incorrectly. Fixes #54
+- 🩹🎨 fix: positioning of the list and the hint element
+- 🎨💄✨ style: refactor to use flexbox instead of absolute positioning
+- Revert "♻️ chore: remove unrequired value from boolean attrs"
+- 🐛 fix: remove aria-label from hint. Fixes #53
+- ♻️ chore: remove unrequired value from boolean attrs
+- 🩹 fix: use semantic html, replace span by div
+
+
 **v4.18.0 (17 mars 2023)**
 - 🩹 fix: set list width in pixels to support firefox within offcanvas. Fixes #47
 - 📝 docs: add details about the new classNames config object
