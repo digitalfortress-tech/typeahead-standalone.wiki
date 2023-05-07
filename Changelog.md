@@ -1,5 +1,8 @@
 **Release Notes**
 
+**v4.20.0 (07 May 2023)**
+- 🐛 fix: handle input event correctly for Firefox Android #54
+
 **v4.19.0 (16 avril 2023)**
 - 🐛 fix: FF mobile handle input event being called incorrectly. Fixes #54
 - 🩹🎨 fix: positioning of the list and the hint element
