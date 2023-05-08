@@ -1,5 +1,11 @@
 **Release Notes**
 
+**v4.20.1 (08 mai 2023)**
+- 📝 docs: update CI badge details 
+- 🗑️ chore: remove travis CI config 
+- 👷 feat: Add .circleci/config.yml
+
+
 **v4.20.0 (07 May 2023)**
 - 🐛 fix: handle input event correctly for Firefox Android #54
 
