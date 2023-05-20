@@ -1,6 +1,19 @@
 **Release Notes**
 
-**v4.20.1 (08 mai 2023)**
+**v4.21.0 (20 May 2023)**
+- 🚨 chore: remove unsafe chaining (courtesy: eslint)
+- ✅ test: navigate to link within suggestion template
+- 🩹 fix: enable event default behaviour on suggestion click
+- ✅ test: add test to check handling of Esc key, fix broken tests post upgrade
+- ♿️ chore: fix accessibility issues with list header/footer
+- ⬆️ chore: upgrade Cypress, axe and npm audit fixes
+- 📝 docs: add details about user input event
+- 📝 docs: replace travis-CI badge with circle-CI badge
+- ✅ test: user input event is emitted via click and via keypress
+- ✨ feat: emit a custom input event when a suggestion is selected. Fixes #60
+
+
+**v4.20.1 (08 May 2023)**
 - 📝 docs: update CI badge details 
 - 🗑️ chore: remove travis CI config 
 - 👷 feat: Add .circleci/config.yml
@@ -9,7 +22,7 @@
 **v4.20.0 (07 May 2023)**
 - 🐛 fix: handle input event correctly for Firefox Android #54
 
-**v4.19.0 (16 avril 2023)**
+**v4.19.0 (16 April 2023)**
 - 🐛 fix: FF mobile handle input event being called incorrectly. Fixes #54
 - 🩹🎨 fix: positioning of the list and the hint element
 - 🎨💄✨ style: refactor to use flexbox instead of absolute positioning
@@ -19,7 +32,7 @@
 - 🩹 fix: use semantic html, replace span by div
 
 
-**v4.18.0 (17 mars 2023)**
+**v4.18.0 (17 March 2023)**
 - 🩹 fix: set list width in pixels to support firefox within offcanvas. Fixes #47
 - 📝 docs: add details about the new classNames config object
 - ♻️ chore: deprecate className and reuse the new classNames config for wrapper class
