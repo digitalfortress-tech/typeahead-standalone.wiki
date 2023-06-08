@@ -1,5 +1,10 @@
 **Release Notes**
 
+**v4.22.0 (08 Jun 2023)**
+- ✅ test: add tests for APIs
+- 📝 docs: add details about the reset and addToIndex api
+- ✨🎉 feat: expose addToIndex and reset methods
+
 **v4.21.0 (20 May 2023)**
 - 🚨 chore: remove unsafe chaining (courtesy: eslint)
 - ✅ test: navigate to link within suggestion template
