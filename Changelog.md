@@ -1,5 +1,9 @@
 **Release Notes**
 
+**v4.23.0 (31 Aug 2023)**
+- ✨ feat: provide input to url callback for remote calls. Fixes #66
+
+
 **v4.22.0 (08 Jun 2023)**
 - ✅ test: add tests for APIs
 - 📝 docs: add details about the reset and addToIndex api
