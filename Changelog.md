@@ -1,5 +1,16 @@
 **Release Notes**
 
+**v4.24.0 (07 Feb 2024)**
+- 📝 docs: update template info on config page
+- 🗑️ remove circle CI. Update docs
+- 💚 add github action workflow to build and test
+- ✅ test: navigate default suggestions
+- 🐛 fix: sorting by query and group behavior
+- ✅ fix e2e tests
+- Add info about defaultItems in resultSet
+- Fix keyboard navigation for default items (Thanks to @amritapathak89 )
+
+
 **v4.23.0 (31 Aug 2023)**
 - ✨ feat: provide input to url callback for remote calls. Fixes #66
 
