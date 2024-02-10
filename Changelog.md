@@ -1,5 +1,12 @@
 **Release Notes**
 
+**v4.25.0 (10 Feb 2024)**
+- 🙈 add cypress downloaded to gitignore
+- 💚 split CI jobs, run unit tests as well
+- ✨🔥⚡️💚 feat: update packages, add es6 dev mode, fix CI
+- 🔥✨🏗️ chore: migrate to vite, vitest and pnpm. Fixes #63 
+- 💸 Update funding info
+
 **v4.24.0 (07 Feb 2024)**
 - 📝 docs: update template info on config page
 - 🗑️ remove circle CI. Update docs
