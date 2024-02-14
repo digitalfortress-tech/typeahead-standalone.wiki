@@ -1,5 +1,12 @@
 **Release Notes**
 
+**v4.25.1 (14 Feb 2024)**
+- 📝 Add JS-docs and examples to typings
+- 💚 ci: fix caching cypress binary
+- 🏷️ Split types into separate files
+- 📝 docs: add info to type definitions
+- 🏷️ Fix typescript types
+
 **v4.25.0 (10 Feb 2024)**
 - 🙈 add cypress downloaded to gitignore
 - 💚 split CI jobs, run unit tests as well
