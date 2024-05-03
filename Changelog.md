@@ -1,5 +1,14 @@
 **Release Notes**
 
+**v4.26.0 (03 mai 2024)**
+- 📝 docs: update readme and version history 
+- 🔖 minor version bump to v4.26.0 
+- 🐛 fix: export entire dist directory 
+- 🐛 fix: expose stylesheet correctly 
+- 🔖 patch version bump to v4.25.3 
+- 🩹 fix: docs and package json entry points 
+- 🚨 [HOTFIX] revert to .js as cjs returns unwanted headers on CDN
+
 **v4.25.1 (14 Feb 2024)**
 - 📝 Add JS-docs and examples to typings
 - 💚 ci: fix caching cypress binary
