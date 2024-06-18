@@ -1,6 +1,44 @@
 **Release Notes**
 
-**v4.26.0 (03 mai 2024)**
+**v5.0.0 (14 June 2024)**
+- ⚙️ chore: set highlight config option to true by default
+- ⚡️ chore: limit input query tokens to improve performance
+- 📝 chore: add example to test performance
+- 💥 chore: refactor items to hits for clarity
+- ♻️ chore: cleanup unrequired assignments
+- 📝 docs: add details about support for nested properties for groupKey config option
+- ✅ test: added e2e test for groupKey
+- ✨ feat: add support for nested keys when using the groupKey
+- 📝 docs: add usage details of nested keys
+- ✅ test: add e2e test for validating usage of nested keys
+- ✨✅ feat: add support for nested keys
+- 🦺 chore: mark package as side effect free
+- 🩹 fix: highlight all search terms correctly
+- ♻️ chore: refactor accessibility tests to use esm version
+- 🏷️ chore: correct esm /umd typings
+- 🧑‍💻 chore: add recipe to generate packed version for testing types
+- ⬆️ chore: upgrade dependencies
+- 📝 docs: add details for trie internal methods
+- 💥 chore: refactor container to wrapper in the resultSet
+- 💥 feat: use return value of empty template to display default suggestions/custom html
+- 🎨📝 docs: add details about tokenizer, minor styling
+- ✅ test: add unit + e2e tests for tokenizer
+- ✨ feat: add tokenizer config option
+- 📝 docs: replace artifacts of identifier and dataTokens
+- 💥 chore: replace groupIdentifier by groupKey
+- 💥 chore: replace identifier and dataTokens by keys
+- 📝 docs: update readme, doc site
+- ✅ test: fix tests post removal of deprecated items
+- 💥 chore: move config debounceRemote into remote config
+- 💄 style: add shadow, curved borders and max height for suggestion list
+- 🗑️ chore: remove config classname in favor of wrapper class
+- 🩹 fix: highlight multiple words irrespective of order for multiple queries
+- ⚡️ feat: optimise code for speed, early exits, misc efficiency updates
+- ⚡️ feat: optimize the search function of trie
+- ⚡️ feat: improve performance of the find fn within the trie
+- ⚡️ feat: opmitize performance
+
+**v4.26.0 (03 May 2024)**
 - 📝 docs: update readme and version history 
 - 🔖 minor version bump to v4.26.0 
 - 🐛 fix: export entire dist directory 
