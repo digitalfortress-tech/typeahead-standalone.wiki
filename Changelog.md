@@ -1,5 +1,11 @@
 **Release Notes**
 
+**v5.1.0 (21 juin 2024)**
+- 🐛 fix: remote url being as callback. Fixes #80 
+- 📝🩹 chore: clarify docs, fix trie example 
+- 🔍️ chore: update sitemap to include demo website 
+- 📝 docs: update version info
+
 **v5.0.0 (14 June 2024)**
 - ⚙️ chore: set highlight config option to true by default
 - ⚡️ chore: limit input query tokens to improve performance
