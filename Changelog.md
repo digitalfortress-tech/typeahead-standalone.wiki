@@ -1,6 +1,20 @@
 **Release Notes**
 
-**v5.1.0 (21 juin 2024)**
+**v5.2.0 (25 June 2024)**
+- 🔖 minor version bump to v5.2.0
+- 🩹 fix: keyboard navigation via tab key
+- 📝 docs: add details about listScrollOptions config param
+- ✨ feat: add listScrollOptions config parameter
+- 🚨 chore: fix eslint config and reported errors
+- refactor vite config to ts
+- fix: only scroll window if selected suggestion is out of view
+- ✅ test: refactor js unit test files to ts
+- 🗑 chore: remove unused e2e tests
+- 🔧 chore: update meta data for test pages
+- fix: remove tabindex from tt-list
+
+
+**v5.1.0 (21 June 2024)**
 - 🐛 fix: remote url being as callback. Fixes #80 
 - 📝🩹 chore: clarify docs, fix trie example 
 - 🔍️ chore: update sitemap to include demo website 
