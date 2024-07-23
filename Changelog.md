@@ -1,5 +1,10 @@
 **Release Notes**
 
+**v5.3.0 (23 July. 2024)**
+- ♻️ chore: minor refactoring of retainFocus option and its docs
+- feat: add retainFocus config parameter (#83)
+
+
 **v5.2.0 (25 June 2024)**
 - 🔖 minor version bump to v5.2.0
 - 🩹 fix: keyboard navigation via tab key
