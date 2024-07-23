@@ -1,6 +1,6 @@
 **Release Notes**
 
-**v5.3.0 (23 July. 2024)**
+**v5.3.0 (23 July 2024)**
 - ♻️ chore: minor refactoring of retainFocus option and its docs
 - feat: add retainFocus config parameter (#83)
 
