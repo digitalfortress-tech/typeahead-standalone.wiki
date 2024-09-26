@@ -1,5 +1,9 @@
 **Release Notes**
 
+**v5.3.1 (26 Sep 2024)**
+- ✅ test: verify selection of default items via keyboard navigation 
+- 🐛 fix: submit items from empty list correctly. Fixes #86
+
 **v5.3.0 (23 July 2024)**
 - ♻️ chore: minor refactoring of retainFocus option and its docs
 - feat: add retainFocus config parameter (#83)
