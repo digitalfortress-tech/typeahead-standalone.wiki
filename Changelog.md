@@ -1,5 +1,8 @@
 **Release Notes**
 
+**v5.3.2 (03 Oct 2024)**
+- 🩹 fix: resize list container when the inputs size changes. Fixes #88
+
 **v5.3.1 (26 Sep 2024)**
 - ✅ test: verify selection of default items via keyboard navigation 
 - 🐛 fix: submit items from empty list correctly. Fixes #86
