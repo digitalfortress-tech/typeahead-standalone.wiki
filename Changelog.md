@@ -1,5 +1,14 @@
 **Release Notes**
 
+**v5.4.0 (18 Nov 2024)**
+- 📝 docs: update docs for updateHits hook with new parameters and return flags 
+- ✨ feat: add possibility to update search index from within the updateHits hook 
+- ✨✅ feat: display loader within hooks if necessary 
+- 📝 docs: add docs for hooks config option 
+- ✅ test: add test for updateHits hook 
+- ✨ feat: add hook to allow overriding search results 
+- 🐛 fix: broken hints with aplinejs or htmx. Closes #85
+
 **v5.3.2 (03 Oct 2024)**
 - 🩹 fix: resize list container when the inputs size changes. Fixes #88
 
